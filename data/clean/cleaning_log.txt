@@ -1,0 +1,7 @@
+Start: 10915 station-days from 14 sensors
+Dropped 0 duplicate station-days
+Dropped 0 rows with no PM2.5 value
+Dropped 12 impossible values (negative or above 500)
+Dropped 2878 days with under 75% hourly coverage
+End: 8025 rows
+Rows in 2023-2024 (should be 0): 0
